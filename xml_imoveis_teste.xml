@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed>
+  <listings>
+    <listing>
+      <id>1</id>
+      <title>Imóvel 1 - Apartamento</title>
+      <type>forSale</type>
+      <price>350000</price>
+      <neighborhood>Bairro 1</neighborhood>
+      <bedrooms>2</bedrooms>
+      <bathrooms>2</bathrooms>
+      <photos>
+        <photo>https://example.com/imovel1/foto1.jpg</photo>
+        <photo>https://example.com/imovel1/foto2.jpg</photo>
+        <photo>https://example.com/imovel1/foto3.jpg</photo>
+      </photos>
+    </listing>
+    <listing>
+      <id>2</id>
+      <title>Imóvel 2 - Apartamento</title>
+      <type>forRent</type>
+      <price>2500</price>
+      <neighborhood>Bairro 2</neighborhood>
+      <bedrooms>3</bedrooms>
+      <bathrooms>1</bathrooms>
+      <photos>
+        <photo>https://example.com/imovel2/foto1.jpg</photo>
+        <photo>https://example.com/imovel2/foto2.jpg</photo>
+        <photo>https://example.com/imovel2/foto3.jpg</photo>
+      </photos>
+    </listing>
+    <listing>
+      <id>3</id>
+      <title>Imóvel 3 - Apartamento</title>
+      <type>forSale</type>
+      <price>350000</price>
+      <neighborhood>Bairro 3</neighborhood>
+      <bedrooms>1</bedrooms>
+      <bathrooms>2</bathrooms>
+      <photos>
+        <photo>https://example.com/imovel3/foto1.jpg</photo>
+        <photo>https://example.com/imovel3/foto2.jpg</photo>
+        <photo>https://example.com/imovel3/foto3.jpg</photo>
+      </photos>
+    </listing>
+    <listing>
+      <id>4</id>
+      <title>Imóvel 4 - Apartamento</title>
+      <type>forRent</type>
+      <price>2500</price>
+      <neighborhood>Bairro 4</neighborhood>
+      <bedrooms>2</bedrooms>
+      <bathrooms>1</bathrooms>
+      <photos>
+        <photo>https://example.com/imovel4/foto1.jpg</photo>
+        <photo>https://example.com/imovel4/foto2.jpg</photo>
+        <photo>https://example.com/imovel4/foto3.jpg</photo>
+      </photos>
+    </listing>
+    <listing>
+      <id>5</id>
+      <title>Imóvel 5 - Apartamento</title>
+      <type>forSale</type>
+      <price>350000</price>
+      <neighborhood>Bairro 5</neighborhood>
+      <bedrooms>3</bedrooms>
+      <bathrooms>2</bathrooms>
+      <photos>
+        <photo>https://example.com/imovel5/foto1.jpg</photo>
+        <photo>https://example.com/imovel5/foto2.jpg</photo>
+        <photo>https://example.com/imovel5/foto3.jpg</photo>
+      </photos>
+    </listing>
+  </listings>
+</feed>
